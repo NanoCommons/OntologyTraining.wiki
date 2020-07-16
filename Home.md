@@ -1,4 +1,4 @@
-# Welcome to the Ontology Training wiki!
+# Welcome to the NanoCommons Ontology Training wiki!
 
 NanoCommons is helping different project as part of  offers [Transnational Access (TA)](https://www.nanocommons.eu/e-infrastructure/transnational-access-services/) to manage their data, create rich metadata to describe the data, annotate it with ontologies and upload it to public data warehouses to allow FAIR sharing. Since these projects
 
