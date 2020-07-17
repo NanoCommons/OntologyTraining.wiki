@@ -4,6 +4,9 @@ NanoCommons is helping different project as part of  offers [Transnational Acces
 
 For now, this is just a pile of links to material, we produced in different setting. But we will organize this at one point in time and group it for different levels of expertise and data types.
 
+## [The Nano Ontology Universe](The-Nano-Ontology-Universe)
+Diagram to describe the interactions between data providers, domain experts and ontology developers to speed up the integration of new ontology terms envisioned by the NanoCommons project to support the EU NanoSafety Cluster. 
+
 ## Training for beginners:
 * <a href="https://acenano.douglasconnect.com/media/dissemination/events/2020/03/04/ACEnano_Training_4_March_2020_1.pdf" target="_blank">ACEnano data warehouse training</a> with a section on ontologies and how they are used in the upload interface.
 
