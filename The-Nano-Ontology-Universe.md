@@ -1,1 +1,2 @@
-# The Nano Ontology Universe according to T. Exner
+# The Nano Ontology Universe
+(according to T. Exner)
