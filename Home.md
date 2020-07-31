@@ -9,6 +9,7 @@ Diagram to describe the interactions between data providers, domain experts and 
 
 ## Training for beginners:
 * <a href="https://acenano.douglasconnect.com/media/dissemination/events/2020/03/04/ACEnano_Training_4_March_2020_1.pdf" target="_blank">ACEnano data warehouse training</a> with a section on ontologies and how they are used in the upload interface.
+* [Browsing the eNM ontology with BioPortal, AberOWL and Protégé](https://enanomapper.github.io/tutorials/BrowseOntology/Tutorial%20browsing%20eNM%20ontology.html)
 
 ## eNanoMapper ontology training
 
@@ -21,7 +22,6 @@ Diagram to describe the interactions between data providers, domain experts and 
       * [Exercise 4: Adding a nanomaterial](https://openrisknet.github.io/workshop/OntologyWorkshop/nanomaterial.html)
       * [Exercise 5: Creating an eNanoMapper data set in RDF](https://openrisknet.github.io/workshop/OntologyWorkshop/rdf.html)
 * [Adding ontology terms](https://enanomapper.github.io/tutorials/Added%20ontology%20terms/README.html)
-* [Browsing the eNM ontology with BioPortal, AberOWL and Protégé](https://enanomapper.github.io/tutorials/BrowseOntology/Tutorial%20browsing%20eNM%20ontology.html)
 
 ## Additional topics 
 * <a href="https://github.com/OpenRiskNet/home/wiki/Modelling-IC50-results" target="_blank">Ideas</a> to represent complex terms by a combination of existing ontology terms as discussed during the OpenRiskNet project.
